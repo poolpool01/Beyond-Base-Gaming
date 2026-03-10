@@ -1,16 +1,74 @@
-# React + Vite
+# 🎮 Gaming Blog UI (React + TailwindCSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+โปรเจกต์นี้เป็นการพัฒนา **Gaming Blog / Magazine Website UI** โดยใช้  
+**React + TailwindCSS** เพื่อฝึกการออกแบบ Layout แบบเว็บไซต์ข่าว / Blog
 
-Currently, two official plugins are available:
+ตัวเว็บมีหลาย Section เช่น
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Hero Section
+- Categories
+- Spotlight
+- Trending News
+- Popular News
+- Recent Posts
+- Follow Us
+- Newsletter
+- BestNews
 
-## React Compiler
+เน้นการฝึก **Responsive Layout + Component Reusable**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# 🚀 เทคโนโลยีที่ใช้
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- TailwindCSS
+- React Icons
+- Vite
+
+---
+
+# ✨ Features
+
+- Responsive Design รองรับ Mobile / Desktop
+- Card Layout แบบ Magazine
+- Image Overlay Effect
+- Hover Animation
+- Reusable Components
+- Layout แบบ News Website
+
+---
+
+# 📸 ตัวอย่างหน้าตาเว็บไซต์
+
+## Home Page
+<img width="2543" height="1243" alt="image" src="https://github.com/user-attachments/assets/be60e2cf-c917-4969-a931-3e9af42f9583" />
+
+---
+
+<img width="2542" height="1240" alt="image" src="https://github.com/user-attachments/assets/f9dae353-dcc0-4df5-8aa8-64b7330eaf13" />
+
+---
+
+<img width="490" height="1059" alt="image" src="https://github.com/user-attachments/assets/04f4409f-d51c-4aa4-be39-841812709754" />
+
+---
+
+# ⚙️ วิธีติดตั้งโปรเจกต์
+
+1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/yourusername/gaming-blog-ui.git
+```
+
+
+2️⃣ ติดตั้ง dependencies
+```bash
+npm install
+```
+
+3️⃣ รันโปรเจกต์
+```bash
+npm run dev
+```
